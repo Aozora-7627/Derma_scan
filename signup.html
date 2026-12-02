@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Create Account — Derma Scan</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            background-color: #f8fcfe;
+            color: #1e293b;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        /* Navbar */
+        .nav-logo a {
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-logo i {
+            color: #48c5f0;
+        }
+        .text-deepink {
+            color: #48c5f0;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .navbar .nav-link {
+            color: #1e293b;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: #48c5f0 !important;
+        }
+        /* Brand Utilities */
+        .brand-cyan {
+            color: #48c5f0;
+        }
+        .navy-heading {
+            color: #052c65;
+        }
+        .bg-cyan-tint {
+            background-color: #e8f7fc;
+        }
+        .border-cyan-soft {
+            border-color: #d7f3fa !important;
+        }
+        .btn-derma {
+            background-color: #48c5f0;
+            border-color: #48c5f0;
+            color: #052c65;
+            font-weight: 600;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+        .btn-derma:hover {
+            background-color: #82e6ee;
+            border-color: #82e6ee;
+            color: #052c65;
+        }
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #48c5f0;
+            box-shadow: 0 0 0 0.2rem rgba(72, 197, 240, 0.22);
+        }
+        .form-check-input:checked {
+            background-color: #48c5f0;
+            border-color: #48c5f0;
+        }
+        .auth-link {
+            color: #48c5f0;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .auth-link:hover {
+            color: #052c65;
+            text-decoration: underline;
+        }
+        /* Footer */
+        footer {
+            margin-top: auto;
+        }
+        footer a.footer-link:hover {
+            color: #48c5f0 !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <div class="navbar navbar-expand-lg bg-white border-bottom sticky-top px-3 px-md-4 py-2">
+        <div class="container">
+            <div class="nav-logo">
+                <a href="index.html#home">
+                    <i class="fa fa-user-md" style="font-size: 36px;"></i>
+                    <span class="font-heading text-2xl font-bold text-deepink">Derma Scan</span>
+                </a>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#dermaNavbar" aria-controls="dermaNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="dermaNavbar">
+                <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactUs.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-derma btn-sm px-3 py-2 rounded-3" href="signin.html">Sign In</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Sign-Up Form Section -->
+    <main class="py-5 my-auto">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-9 col-lg-6">
+                    <div class="bg-white border border-cyan-soft rounded-4 shadow-sm p-4 p-md-5">
+                        <!-- Top Icon & Heading -->
+                        <div class="text-center mb-4">
+                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-cyan-tint mb-3" style="width: 60px; height: 60px;">
+                                <i class="fa fa-user-plus fs-3 brand-cyan"></i>
+                            </div>
+                            <h2 class="fw-bold navy-heading mb-1">Create Your Account</h2>
+                            <p class="text-muted small mb-0">Join Derma Scan to track your monthly skin checks and save assessment summaries.</p>
+                        </div>
+
+                        <!-- Sign-Up Form -->
+                        <form id="signUpForm">
+                            <div class="row g-3 mb-3">
+                                <div class="col-sm-6">
+                                    <label for="firstName" class="form-label fw-semibold">First Name</label>
+                                    <input type="text" class="form-control" id="firstName" placeholder="e.g., Ayesha" required>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="lastName" class="form-label fw-semibold">Last Name</label>
+                                    <input type="text" class="form-control" id="lastName" placeholder="e.g., Khan" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="signupEmail" class="form-label fw-semibold">Email Address</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white border-end-0 text-muted">
+                                        <i class="fa fa-envelope-o"></i>
+                                    </span>
+                                    <input type="email" class="form-control border-start-0" id="signupEmail" placeholder="name@example.com" required>
+                                </div>
+                            </div>
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-sm-6">
+                                    <label for="signupAge" class="form-label fw-semibold">Age Group <span class="text-muted fw-normal small">(Optional)</span></label>
+                                    <select class="form-select" id="signupAge">
+                                        <option value="" selected>Select age group...</option>
+                                        <option value="Under 18">Under 18</option>
+                                        <option value="18–30">18–30</option>
+                                        <option value="31–45">31–45</option>
+                                        <option value="46–60">46–60</option>
+                                        <option value="Over 60">Over 60</option>
+                                    </select>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="signupPhone" class="form-label fw-semibold">Phone <span class="text-muted fw-normal small">(Optional)</span></label>
+                                    <input type="tel" class="form-control" id="signupPhone" placeholder="+92 300 0000000">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="signupPassword" class="form-label fw-semibold">Password</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white border-end-0 text-muted">
+                                        <i class="fa fa-lock"></i>
+                                    </span>
+                                    <input type="password" class="form-control border-start-0 border-end-0" id="signupPassword" placeholder="At least 8 characters" minlength="8" required>
+                                    <button class="btn btn-outline-secondary border-start-0 toggle-pwd" type="button" data-target="signupPassword" aria-label="Show or hide password">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="confirmPassword" class="form-label fw-semibold">Confirm Password</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white border-end-0 text-muted">
+                                        <i class="fa fa-lock"></i>
+                                    </span>
+                                    <input type="password" class="form-control border-start-0 border-end-0" id="confirmPassword" placeholder="Re-enter your password" minlength="8" required>
+                                    <button class="btn btn-outline-secondary border-start-0 toggle-pwd" type="button" data-target="confirmPassword" aria-label="Show or hide confirm password">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                </div>
+                                <div id="passwordMismatch" class="text-danger small mt-1 d-none">
+                                    Passwords do not match. Please check and try again.
+                                </div>
+                            </div>
+
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="monthlyReminder">
+                                <label class="form-check-label small text-muted" for="monthlyReminder">
+                                    Send me friendly monthly reminders to perform a skin self-check
+                                </label>
+                            </div>
+
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="termsAgree" required>
+                                <label class="form-check-label small text-muted" for="termsAgree">
+                                    I agree to the Terms of Use and understand Derma Scan provides educational awareness tools, not medical diagnoses.
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-derma w-100 py-2 fs-6 mb-3">
+                                Create Account
+                            </button>
+
+                            <div id="signUpAlert" class="alert alert-success small py-2 mb-3 d-none" role="alert">
+                                Account created successfully! Redirecting you to Sign In...
+                            </div>
+
+                            <p class="text-center text-muted small mb-0">
+                                Already have an account? <a href="signin.html" class="auth-link">Sign In</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 3. Footer -->
+    <footer class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <div class="col-md-5">
+                    <a href="index.html#home" class="text-decoration-none d-inline-flex align-items-center mb-2">
+                        <i class="fa fa-user-md me-2 brand-cyan" style="font-size: 28px;"></i>
+                        <span class="fs-4 fw-bold brand-cyan">Derma Scan</span>
+                    </a>
+                    <p class="text-secondary small mb-0">
+                        Empowering individuals with skin cancer awareness, ABCDE early detection guidance, and proactive self-assessment resources.
+                    </p>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="fw-bold text-uppercase mb-3 brand-cyan">Quick Links</h6>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><a href="index.html#home" class="footer-link text-secondary text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="index.html#about-section" class="footer-link text-secondary text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="insights.html" class="footer-link text-secondary text-decoration-none">Skin Insights</a></li>
+                        <li class="mb-2"><a href="assessment.html" class="footer-link text-secondary text-decoration-none">Self-Assessment</a></li>
+                        <li><a href="index.html#contactUsForm" class="footer-link text-secondary text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h6 class="fw-bold text-uppercase mb-3 brand-cyan">Contact</h6>
+                    <ul class="list-unstyled text-secondary small mb-3">
+                        <li class="mb-2"><i class="fa fa-map-marker me-2 brand-cyan"></i>123 Health Avenue, Medical District</li>
+                        <li class="mb-2"><i class="fa fa-envelope me-2 brand-cyan"></i>support@dermascan.org</li>
+                        <li><i class="fa fa-phone me-2 brand-cyan"></i>+92 (300) 123-4567</li>
+                    </ul>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="footer-link text-secondary" aria-label="Facebook"><i class="fa fa-facebook fs-5"></i></a>
+                        <a href="#" class="footer-link text-secondary" aria-label="Twitter"><i class="fa fa-twitter fs-5"></i></a>
+                        <a href="#" class="footer-link text-secondary" aria-label="Instagram"><i class="fa fa-instagram fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-3 text-center text-secondary small">
+                <p class="mb-1">
+                    <strong>Medical Disclaimer:</strong> Derma Scan provides educational self-assessment tools only and does not replace professional medical advice or diagnosis. Consult a qualified dermatologist for any skin concerns.
+                </p>
+                <p class="mb-0">© 2026 Derma Scan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+    <script>
+        // Show / Hide Password Toggle for both password fields
+        document.querySelectorAll(".toggle-pwd").forEach(btn => {
+            btn.addEventListener("click", function () {
+                const input = document.getElementById(this.dataset.target);
+                const icon = this.querySelector("i");
+                const isHidden = input.type === "password";
+                input.type = isHidden ? "text" : "password";
+                icon.className = isHidden ? "fa fa-eye-slash" : "fa fa-eye";
+            });
+        });
+
+        // Validate Password Match & Handle Sign-Up Submission
+        const signUpForm = document.getElementById("signUpForm");
+        const passwordInput = document.getElementById("signupPassword");
+        const confirmInput = document.getElementById("confirmPassword");
+        const mismatchAlert = document.getElementById("passwordMismatch");
+
+        confirmInput.addEventListener("input", function () {
+            if (confirmInput.value && passwordInput.value !== confirmInput.value) {
+                mismatchAlert.classList.remove("d-none");
+            } else {
+                mismatchAlert.classList.add("d-none");
+            }
+        });
+
+        signUpForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            if (passwordInput.value !== confirmInput.value) {
+                mismatchAlert.classList.remove("d-none");
+                confirmInput.focus();
+                return;
+            }
+
+            mismatchAlert.classList.add("d-none");
+            document.getElementById("signUpAlert").classList.remove("d-none");
+
+            setTimeout(() => {
+                window.location.href = "signin.html";
+            }, 1400);
+        });
+    </script>
+</body>
+</html>

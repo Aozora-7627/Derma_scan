@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name ="viewport" content="width=device-width, initial-scale=1">
+        <title>Derma Scan — Skin Cancer Awareness & Self-Assessment</title>
+    
+        <!-- lang font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+        <!-- font-awsome-icon -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+         <!-- bootsrap -->
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+        <style>
+            .nav-logo a {
+                text-decoration: none;
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+            }
+            .nav-logo i {
+                color: #48c5f0;
+            }
+            .text-deepink {
+                color: #48c5f0; /* Swap to #052c65 if your custom class uses deep navy */
+                font-size: 1.5rem;
+                font-weight: 700;
+            }
+            .navbar .nav-link {
+                color: #1e293b;
+                font-weight: 500;
+                transition: color 0.2s ease;
+            }
+            .navbar .nav-link:hover,
+            .navbar .nav-link:focus {
+                color: #48c5f0 !important;
+            }
+            body {
+                font-family: "Plus Jakarta Sans", sans-serif;
+                font-size: 16px;
+                color: #48c5f0;
+            }
+            #hero-section {
+            background-image: url('hero-section-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 400px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            }
+            #hero-section.section {
+                margin-top: 0;
+            }
+            .section{
+                margin: 50px 0;
+            }
+            .center{
+                text-align: center;
+                padding-bottom: 20px;
+            }
+            .bg-cyan-400{
+                background-color: #82e6ee;
+                color:#fff;
+            }
+            
+            details.faq-card {
+                border-color: #d7f3fa !important;
+                transition: border-color 0.2s ease, background-color 0.2s ease;
+            }
+            details.faq-card:hover {
+                border-color: #82e6ee !important;
+            }
+            details.faq-card[open] {
+                border-color: #48c5f0 !important;
+                background-color: #f6fdff;
+            }
+            summary.faq-question {
+                color: #052c65;
+                cursor: pointer;
+                list-style: none;
+            }
+            summary.faq-question::-webkit-details-marker {
+                display: none;
+            }
+            .faq-icon {
+                color: #48c5f0;
+                background-color: #e8f7fc;
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 0.8rem;
+                flex-shrink: 0;
+                transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+            }
+            details[open] .faq-icon {
+                transform: rotate(180deg);
+                background-color: #48c5f0;
+                color: #ffffff;
+            }
+
+        </style>  
+        
+    </head>
+    <body>
+        <div class="navbar navbar-expand-lg bg-white border-bottom sticky-top px-3 px-md-4 py-2">
+            <div class="container-fluid">
+                <!-- Your exact logo block -->
+                <div class="nav-logo">
+                    <a href="#home" class="text-decoration-none d-inline-flex align-items-center gap-2">
+                        <i class="fa fa-user-md" style="font-size: 36px; color: #48c5f0;"></i>
+                        <span class="font-heading text-2xl font-bold text-deepink">Derma Scan</span>
+                    </a>
+                </div>
+
+                <!-- Mobile hamburger toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#dermaNavbar" aria-controls="dermaNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Right-aligned quick links -->
+                <div class="collapse navbar-collapse" id="dermaNavbar">
+                    <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hero-section">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about-section">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#cards-section">ABCDE Guide</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sign-in_form.html">Sign In</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contactUs.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- section1 -->
+        <section id="hero-section" class=" hero section">
+            <div class="container text-center">
+                <div>
+                    <h1 class="h1" >Welcome to Derma Scan</h1>
+                    <p>Your trusted partner in skin cancer awareness and self-assessment.</p>
+                    <a href="insights.html" class="btn btn-derma px-4 py-2 rounded-pill shadow-sm border">Get Started</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 3. About Us Section -->
+        <section id="about-section" class="py-4">
+            <div class="container">
+                <div class="bg-cyan-tint rounded-4 p-4 p-md-5 shadow-sm">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-8">
+                            <span class="badge bg-white text-dark border mb-2 px-3 py-2 rounded-pill">About Derma Scan</span>
+                            <h2 class="fw-bold mb-3" style="color: #052c65;">Empowering Early Skin Health Awareness</h2>
+                            <p class="text-muted mb-0">
+                                Skin cancer is one of the most preventable and treatable cancers when detected early. Derma Scan bridges the gap between everyday awareness and clinical care by helping you recognize warning signs, track skin changes clearly, and prepare informed questions for your dermatologist.
+                            </p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end">
+                            <a href="insights.html" class="btn btn-derma px-4 py-2 rounded-pill border ">Explore ABCDE Guide</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section2 -->
+        <section class="section py-4" id="info-section">
+            <div class="container bg-cyan-400 rounded-4 p-4 p-md-5">
+                <div class="row align-items-center">
+                    <h1 class="center">Derma Scan</h1>
+                    <div class="col-md-7">
+                        <h2>Instant skin check</h2>
+                        <p>Derma Scan is a comprehensive platform dedicated to raising awareness about skin cancer and providing tools for self-assessment. Our mission is to empower individuals with knowledge and resources to take proactive steps in monitoring their skin health.</p>
+                        <p>Looking for an quick scanning? DermaScan is a free skin checker that screen triages moles, rashes, and other skin concerns in 30 seconds. It is a wellbeing and monitoring tool, not a medical diagnostic device, and is not a replacement for a clinician.</p>
+                    </div>
+                    <div class="col-md-5">
+                        <img src="sidepic.jpg" alt="About Derma Scan" class="img-thumbnail">  
+                    </div>
+                </div>
+                <div class="row align-items-center">
+                    <div class="col-md-5">
+                        <img src="skin-cancer.jpg" alt="about derma scan" class="img-thumbnail">
+                    </div>
+                    <div class="col-md-7">
+                        <h2>Why it matters</h2>
+                        <p>Skin cancer and inflammatory skin conditions are most treatable when identified early. Melanoma survival rates are significantly higher when detected in its earliest stages.</p>
+                        <p>Use our assessment tool to screen suspicious spots for melanoma, our skin rash identifier for instant rash analysis, and the UV index tan time calculator to plan safer sun exposure based on your Fitzpatrick skin type.</p>
+                        <p >Early awareness leads to better outcomes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- section3 cards-->
+        <section class="section py-4" id="cards-section">
+            <div class="container">
+                <h2 class="text-center mb-2">How Derma Scan Helps You</h2>
+                <p class="text-center text-muted mb-4">Review these key steps and warning signs before starting your self-assessment.</p>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-dark">
+                            <div class="card-body p-4 text-center">
+                                <i class="fa fa-search-plus mb-3" style="font-size: 36px; color: #48c5f0;"></i>
+                                <h4 class="card-title fw-bold">Know the ABCDE Signs</h4>
+                                <p class="card-text text-muted">
+                                    Check spots for <strong>A</strong>symmetry, irregular <strong>B</strong>orders, uneven <strong>C</strong>olor, <strong>D</strong>iameter over 6mm, or <strong>E</strong>volving shape.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-dark">
+                            <div class="card-body p-4 text-center">
+                                <i class="fa fa-check-square-o mb-3" style="font-size: 36px; color: #48c5f0;"></i>
+                                <h4 class="card-title fw-bold">Guided Self-Check</h4>
+                                <p class="card-text text-muted">
+                                    Complete our quick questionnaire below to log concerning spots and understand whether a clinical visit is recommended.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-dark">
+                            <div class="card-body p-4 text-center">
+                                <i class="fa fa-sun-o mb-3" style="font-size: 36px; color: #48c5f0;"></i>
+                                <h4 class="card-title fw-bold">Daily UV Protection</h4>
+                                <p class="card-text text-muted">
+                                    Use broad-spectrum SPF 30+ sunscreen, wear protective clothing, and schedule routine annual skin exams.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="benefits-section" class="py-4">
+            <div class="container">
+                <div class="row g-4 py-4">
+                    <div class="text-center mb-4 ">
+                    <h2 class="fw-bold" style="color: #052c65;">Why Use Derma Scan</h2>
+                    <p class="text-muted">Discover how proactive tracking and awareness support your long-term skin health.</p>
+                </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-dark">
+                            <div class="card-body p-4 text-center">
+                                <i class="fa fa-clock-o fs-2" style="font-size: 36px; color: #48c5f0;"></i>
+                                <h4 class="card-title fw-bold">Early Detection</h4>
+                                <p class="card-text text-muted">
+                                    Spot unusual skin changes sooner by learning what to look for, helping you take timely action when treatment is most effective.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-dark">
+                            <div class="card-body p-4 text-center">
+                                <i class="fa fa-file-text-o fs-2" style="font-size: 36px; color: #48c5f0;"></i>
+                                <h4 class="card-title fw-bold">Better Doctor Visits</h4>
+                                <p class="card-text text-muted">
+                                    Organize your self-check notes and observed spot changes ahead of time so you can share clear details with your dermatologist.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-dark">
+                            <div class="card-body p-4 text-center">
+                                <i class ="fa fa-shield fs-2" style="font-size: 36px; color: #48c5f0;"></i>
+                                <h4 class="card-title fw-bold">Peace of Mind</h4>
+                                <p class="card-text text-muted">
+                                    Build a simple monthly self-exam habit backed by trusted dermatology guidelines, anytime and at zero cost.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- section4 form -->
+        <section id="assessment-preview" class="py-5">
+    <div class="container ">
+        <div class="row g-4 align-items-center">
+            <!-- Left Column: CTA Card -->
+            <div class="col-lg-7 bg-cyan-400 rounded-4 p-4 p-md-5">
+                <div class="p-4 p-md-5 rounded-4 shadow-sm bg-white border" style="border-color: #d7f3fa !important;">
+                    <span class="badge rounded-pill px-3 py-2 mb-3" style="background-color: #e8f7fc; color: #052c65;">
+                        2-Minute Guided Check
+                    </span>
+                    <h2 class="fw-bold mb-3" style="color: #052c65;">Not Sure About a Spot on Your Skin?</h2>
+                    <p class="text-muted mb-4">
+                        Walk through our step-by-step ABCDE self-assessment to log skin changes, review risk factors, and get a printable summary for your dermatologist.
+                    </p>
+
+                    <ul class="list-unstyled text-muted mb-4">
+                        <li class="mb-2">
+                            <i class="fa fa-check-circle me-2" style="color: #48c5f0;"></i>
+                            Covers all <strong>ABCDE</strong> warning signs and physical symptoms
+                        </li>
+                        <li class="mb-2">
+                            <i class="fa fa-check-circle me-2" style="color: #48c5f0;"></i>
+                            Instant next-step guidance based on your answers
+                        </li>
+                        <li>
+                            <i class="fa fa-check-circle me-2" style="color: #48c5f0;"></i>
+                            Free, private, and no account required
+                        </li>
+                    </ul>
+
+                    <a href="sign-in_form.html" class="btn px-4 py-2 rounded-3 fw-semibold" style="background-color: #48c5f0; color: #052c65;">
+                        Start Self-Assessment After Sign-In <i class="fa fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: Keep Your Existing Captioned Picture -->
+            <div class="col-lg-5">
+                <figure class="figure w-100 m-0 p-3 rounded-4 shadow-sm bg-white text-dark">
+                    <img src="pic-next-to-form.jpg" alt="Dermatologist inspecting skin spot" class="figure-img img-fluid rounded-3 mb-2 w-100">
+                    <figcaption class="figure-caption text-muted">
+                        <strong>Self-Check Tip:</strong> Examine your skin in bright natural light once a month and note any new or changing spots to share with a dermatologist.
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- FAQ inserted Section -->
+        <section class="py-5" id="faq-section">
+            <div class="container" style="max-width: 820px;">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold" style="color: #052c65;">Difference between DermaScan & dermatologist</h2>
+                </div>
+
+                <div class="d-flex flex-column gap-3">
+                    <!-- Question 1 (Open by default) -->
+                    <details class="card faq-card border rounded-4 shadow-sm p-3 p-md-4">
+                        <summary class="faq-question d-flex justify-content-between align-items-center fw-bold fs-6">
+                            <span>What is Derma Scan and how does it help me?</span>
+                            <i class="fa fa-chevron-down faq-icon ms-3"></i>
+                        </summary>
+                        <div class="faq-answer text-muted pt-3 mt-3 border-top">
+                            Derma Scan is a skin cancer awareness and self-assessment platform designed to help you monitor your skin health proactively. It guides you through recognized warning signs—like the ABCDE checklist—so you can track concerning spots and know when to seek professional care.
+                        </div>
+                    </details>
+
+                    <!-- Question 2 -->
+                    <details class="card faq-card border rounded-4 shadow-sm p-3 p-md-4">
+                        <summary class="faq-question d-flex justify-content-between align-items-center fw-bold fs-6">
+                            <span>Does Derma Scan replace a visit to a dermatologist?</span>
+                            <i class="fa fa-chevron-down faq-icon ms-3"></i>
+                        </summary>
+                        <div class="faq-answer text-muted pt-3 mt-3 border-top">
+                            No. Derma Scan provides educational resources and a structured self-assessment check, not a medical diagnosis. Only a qualified dermatologist or healthcare provider can examine your skin clinically, perform diagnostic tests, and recommend treatment.
+                        </div>
+                    </details>
+
+                    <!-- Question 3 -->
+                    <details class="card faq-card border rounded-4 shadow-sm p-3 p-md-4">
+                        <summary class="faq-question d-flex justify-content-between align-items-center fw-bold fs-6">
+                            <span>What warning signs should I look for during a self-check?</span>
+                            <i class="fa fa-chevron-down faq-icon ms-3"></i>
+                        </summary>
+                        <div class="faq-answer text-muted pt-3 mt-3 border-top">
+                            Use the <strong>ABCDE</strong> rule when inspecting moles or spots: <strong>A</strong>symmetry (one half looks different), irregular <strong>B</strong>orders, uneven <strong>C</strong>olor, <strong>D</strong>iameter larger than 6mm, and <strong>E</strong>volving size, shape, or symptoms like itching or bleeding.
+                        </div>
+                    </details>
+
+                    <!-- Question 4 -->
+                    <details class="card faq-card border rounded-4 shadow-sm p-3 p-md-4">
+                        <summary class="faq-question d-flex justify-content-between align-items-center fw-bold fs-6">
+                            <span>How often should I perform a skin self-assessment?</span>
+                            <i class="fa fa-chevron-down faq-icon ms-3"></i>
+                        </summary>
+                        <div class="faq-answer text-muted pt-3 mt-3 border-top">
+                            Dermatologists generally recommend doing a full-body skin self-exam once a month in a well-lit room using a mirror for hard-to-see areas. Checking regularly makes it much easier to notice new spots or subtle changes early.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </body>
+    <!-- Footer -->
+    <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <!-- Brand & About -->
+                <div class="col-md-5">
+                    <a href="#home" class="text-decoration-none d-inline-flex align-items-center mb-2">
+                        <i class="fa fa-user-md me-2" style="font-size: 28px; color: #48c5f0;"></i>
+                        <span class="fs-4 fw-bold" style="color: #48c5f0;">Derma Scan</span>
+                    </a>
+                    <p class="text-secondary small mb-0">
+                        Empowering individuals with skin cancer awareness, ABCDE early detection guidance, and proactive self-assessment resources.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3">
+                    <h6 class="fw-bold text-uppercase mb-3" style="color: #48c5f0;">Quick Links</h6>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><a href="#hero-section" class="text-secondary text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="about-section" class="text-secondary text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#cards-section" class="text-secondary text-decoration-none">ABCDE Guide</a></li>
+                        <li class="mb-2"><a href="assessment-form" class="text-secondary text-decoration-none">Self-Assessment</a></li>
+                        <li><a href="contactUs.html" class="text-secondary text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-4">
+                    <h6 class="fw-bold text-uppercase mb-3" style="color: #48c5f0;">Contact</h6>
+                    <ul class="list-unstyled text-secondary small mb-3">
+                        <li class="mb-2"><i class="fa fa-map-marker me-2" style="color: #48c5f0;"></i>123 Health Avenue, Medical District</li>
+                        <li class="mb-2"><i class="fa fa-envelope me-2" style="color: #48c5f0;"></i>support@dermascan.org</li>
+                        <li><i class="fa fa-phone me-2" style="color: #48c5f0;"></i>+92 (300) 123-4567</li>
+                    </ul>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-secondary" aria-label="Facebook"><i class="fa fa-facebook fs-5"></i></a>
+                        <a href="#" class="text-secondary" aria-label="Twitter"><i class="fa fa-twitter fs-5"></i></a>
+                        <a href="#" class="text-secondary" aria-label="Instagram"><i class="fa fa-instagram fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Medical Disclaimer & Copyright -->
+            <div class="pt-3 text-center text-secondary small">
+                <p class="mb-1">
+                    <strong>Medical Disclaimer:</strong> Derma Scan provides educational self-assessment tools only and does not replace professional medical advice or diagnosis. Consult a qualified dermatologist for any skin concerns.
+                </p>
+                <p class="mb-0">&copy; 2026 Derma Scan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</html>

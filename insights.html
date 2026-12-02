@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Skin Cancer Insights — Derma Scan</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            background-color: #f8fcfe;
+            color: #1e293b;
+        }
+        /* Navbar */
+        .nav-logo a {
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-logo i {
+            color: #48c5f0;
+        }
+        .text-deepink {
+            color: #48c5f0;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .navbar .nav-link {
+            color: #1e293b;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: #48c5f0 !important;
+        }
+        /* Brand Utilities */
+        .brand-cyan {
+            color: #48c5f0;
+        }
+        .navy-heading {
+            color: #052c65;
+        }
+        .bg-cyan-tint {
+            background-color: #e8f7fc;
+        }
+        .border-cyan-soft {
+            border-color: #d7f3fa !important;
+        }
+        .btn-derma {
+            background-color: #48c5f0;
+            border-color: #48c5f0;
+            color: #052c65;
+            font-weight: 600;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+        .btn-derma:hover {
+            background-color: #82e6ee;
+            border-color: #82e6ee;
+            color: #052c65;
+        }
+        .section-badge {
+            background-color: #e8f7fc;
+            color: #052c65;
+            border: 1px solid #82e6ee;
+            font-weight: 700;
+            font-size: 0.8rem;
+        }
+        .insight-card {
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .insight-card:hover {
+            transform: translateY(-3px);
+            border-color: #48c5f0 !important;
+        }
+        .icon-circle {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background-color: #e8f7fc;
+            color: #48c5f0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+        }
+        /* Quick Jump Pills */
+        .jump-pill {
+            background-color: #ffffff;
+            color: #052c65;
+            border: 1px solid #d7f3fa;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.875rem;
+            transition: all 0.2s ease;
+        }
+        .jump-pill:hover {
+            background-color: #48c5f0;
+            border-color: #48c5f0;
+            color: #052c65;
+        }
+        /* Footer */
+        footer a.footer-link:hover {
+            color: #48c5f0 !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <div class="navbar navbar-expand-lg bg-white border-bottom sticky-top px-3 px-md-4 py-2">
+        <div class="container">
+            <div class="nav-logo">
+                <a href="index.html#home">
+                    <i class="fa fa-user-md" style="font-size: 36px;"></i>
+                    <span class="font-heading text-2xl font-bold text-deepink">Derma Scan</span>
+                </a>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#dermaNavbar" aria-controls="dermaNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="dermaNavbar">
+                <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contactUsForm">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-derma btn-sm px-3 py-2 rounded-3" href="signin.html">Sign In</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Hero Header Banner -->
+    <header class="py-4">
+        <div class="container">
+            <div class="bg-cyan-tint border border-cyan-soft rounded-4 p-4 p-md-5 shadow-sm">
+                <span class="badge bg-white text-dark border rounded-pill px-3 py-2 mb-3">
+                    <i class="fa fa-book me-1 brand-cyan"></i> Educational Resource
+                </span>
+                <h1 class="display-6 fw-bold navy-heading mb-3">Understanding Skin Cancer: Types, Risks & Prevention</h1>
+                <p class="text-muted mb-4" style="max-width: 780px;">
+                    Knowledge is your strongest defense. Learn how skin cancer develops, the key differences between common and aggressive forms, why early detection dramatically improves survival, and practical habits to protect your skin every day.
+                </p>
+
+                <!-- Quick Section Jump Links -->
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="#what-is-skin-cancer" class="jump-pill px-3 py-2 rounded-pill">What Is Skin Cancer?</a>
+                    <a href="#types-of-skin-cancer" class="jump-pill px-3 py-2 rounded-pill">Main Types</a>
+                    <a href="#mortality-insights" class="jump-pill px-3 py-2 rounded-pill">Mortality & Severity</a>
+                    <a href="#prevention-habits" class="jump-pill px-3 py-2 rounded-pill">Prevention Habits</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Section 1: What Is Skin Cancer? -->
+    <section id="what-is-skin-cancer" class="py-4">
+        <div class="container">
+            <div class="bg-white border border-cyan-soft rounded-4 p-4 p-md-5 shadow-sm">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-7">
+                        <span class="badge section-badge rounded-pill px-3 py-1 mb-2">Overview</span>
+                        <h2 class="fw-bold navy-heading mb-3">What Is Skin Cancer?</h2>
+                        <p class="text-muted">
+                            <strong>Skin cancer</strong> is the abnormal, uncontrolled growth of skin cells in the outermost layer of the skin (the epidermis). It most often occurs when unrepaired DNA damage to skin cells triggers mutations that cause cells to multiply rapidly and form malignant tumors.
+                        </p>
+                        <p class="text-muted mb-0">
+                            The primary driver of this DNA damage is <strong>ultraviolet (UV) radiation</strong> from sunlight and artificial tanning beds. Because it develops on the surface of the body, skin cancer is uniquely visible—making regular visual self-checks one of the most effective ways to catch it at a highly treatable stage.
+                        </p>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="bg-cyan-tint border border-cyan-soft rounded-4 p-4">
+                            <h5 class="fw-bold navy-heading mb-3">
+                                <i class="fa fa-layers me-2 brand-cyan"></i>Where It Starts in the Epidermis
+                            </h5>
+                            <ul class="list-unstyled small text-muted mb-0">
+                                <li class="mb-2 pb-2 border-bottom border-white">
+                                    <strong class="navy-heading">Squamous Cells:</strong> Thin, flat cells forming the top layer of the epidermis.
+                                </li>
+                                <li class="mb-2 pb-2 border-bottom border-white">
+                                    <strong class="navy-heading">Basal Cells:</strong> Round cells located just beneath the squamous cells that continually produce new skin cells.
+                                </li>
+                                <li>
+                                    <strong class="navy-heading">Melanocytes:</strong> Pigment-producing cells in the lower epidermis that make melanin (the pigment giving skin its color).
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Section 2: Main Types of Skin Cancer -->
+    <section id="types-of-skin-cancer" class="py-4">
+        <div class="container">
+            <div class="text-center mb-4">
+                <span class="badge section-badge rounded-pill px-3 py-1 mb-2">Classification</span>
+                <h2 class="fw-bold navy-heading mb-2">Main Types of Skin Cancer</h2>
+                <p class="text-muted mb-0">Different types arise from different skin cells and vary in appearance and behavior.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Type 1: Basal Cell Carcinoma -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="icon-circle"><i class="fa fa-dot-circle-o"></i></span>
+                            <span class="badge bg-cyan-tint text-dark border rounded-pill">Most Common</span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Basal Cell Carcinoma (BCC)</h5>
+                        <p class="text-muted small mb-3">
+                            Begins in the basal cells, typically on sun-exposed areas like the face, ears, and neck.
+                        </p>
+                        <ul class="list-unstyled small text-muted mb-0 mt-auto">
+                            <li class="mb-1"><strong>Appearance:</strong> Pearly or waxy bump, flat flesh-colored lesion, or a sore that bleeds and returns.</li>
+                            <li><strong>Behavior:</strong> Grows slowly and rarely spreads to distant organs, though untreated BCC can damage nearby tissue.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Type 2: Squamous Cell Carcinoma -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="icon-circle"><i class="fa fa-exclamation-circle"></i></span>
+                            <span class="badge bg-cyan-tint text-dark border rounded-pill">2nd Most Common</span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Squamous Cell Carcinoma (SCC)</h5>
+                        <p class="text-muted small mb-3">
+                            Develops in the flat squamous cells of the outer skin, often on the face, scalp, hands, and arms.
+                        </p>
+                        <ul class="list-unstyled small text-muted mb-0 mt-auto">
+                            <li class="mb-1"><strong>Appearance:</strong> Firm red nodule, scaly or crusted flat patch, or rough sore that won't heal.</li>
+                            <li><strong>Behavior:</strong> More likely than BCC to grow deeper or spread if ignored, but highly curable when treated early.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Type 3: Melanoma -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="icon-circle"><i class="fa fa-warning"></i></span>
+                            <span class="badge bg-danger-subtle text-danger border border-danger-subtle rounded-pill">Most Serious</span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Melanoma</h5>
+                        <p class="text-muted small mb-3">
+                            Arises from pigment-producing melanocytes. Can develop inside an existing mole or appear as a new dark spot anywhere on the body.
+                        </p>
+                        <ul class="list-unstyled small text-muted mb-0 mt-auto">
+                            <li class="mb-1"><strong>Appearance:</strong> Follows the <strong>ABCDE</strong> signs—asymmetric shape, irregular borders, multiple colors, >6mm, or evolving.</li>
+                            <li><strong>Behavior:</strong> Can spread rapidly to lymph nodes and internal organs if not caught early.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Type 4: Rare Forms -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="icon-circle"><i class="fa fa-plus-square-o"></i></span>
+                            <span class="badge bg-cyan-tint text-dark border rounded-pill">Less Common</span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Rare Skin Cancers</h5>
+                        <p class="text-muted small mb-3">
+                            Includes <strong>Merkel Cell Carcinoma</strong>, <strong>Sebaceous Gland Carcinoma</strong>, and <strong>Cutaneous Lymphoma</strong>.
+                        </p>
+                        <ul class="list-unstyled small text-muted mb-0 mt-auto">
+                            <li class="mb-1"><strong>Appearance:</strong> Fast-growing painless pink, red, or purple nodules on sun-exposed skin or eyelids.</li>
+                            <li><strong>Behavior:</strong> Uncommon, but require prompt evaluation by a specialist.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Section 3: Mortality & Severity Insights ("Types of Deaths" / How Fatalities Occur) -->
+    <section id="mortality-insights" class="py-4">
+        <div class="container">
+            <div class="bg-white border border-cyan-soft rounded-4 p-4 p-md-5 shadow-sm">
+                <div class="mb-4">
+                    <span class="badge section-badge rounded-pill px-3 py-1 mb-2">Clinical Severity & Outcomes</span>
+                    <h2 class="fw-bold navy-heading mb-2">Skin Cancer Mortality: Which Types Carry the Highest Risk?</h2>
+                    <p class="text-muted mb-0">
+                        While most non-melanoma skin cancers are successfully cured with minor outpatient procedures, fatalities still occur—primarily when aggressive cancers metastasize (spread) before diagnosis.
+                    </p>
+                </div>
+
+                <div class="row g-4 mb-4">
+                    <!-- Melanoma-Related Deaths -->
+                    <div class="col-md-4">
+                        <div class="h-100 p-4 rounded-4 bg-cyan-tint border border-cyan-soft">
+                            <h5 class="fw-bold navy-heading mb-2">
+                                <i class="fa fa-heartbeat me-2 text-danger"></i>1. Melanoma-Related Mortality
+                            </h5>
+                            <p class="text-muted small mb-0">
+                                Although melanoma accounts for a small fraction of total skin cancer cases, it causes the <strong>majority of skin cancer deaths</strong>. Once melanoma penetrates deeply into the dermis, cancer cells can enter the bloodstream or lymphatic system and spread to the lungs, liver, brain, or bones.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Advanced Non-Melanoma Deaths -->
+                    <div class="col-md-4">
+                        <div class="h-100 p-4 rounded-4 bg-cyan-tint border border-cyan-soft">
+                            <h5 class="fw-bold navy-heading mb-2">
+                                <i class="fa fa-medkit me-2 brand-cyan"></i>2. Advanced Squamous Cell & Rare Cancers
+                            </h5>
+                            <p class="text-muted small mb-0">
+                                Neglected <strong>Squamous Cell Carcinoma (SCC)</strong> and rare tumors like <strong>Merkel Cell Carcinoma</strong> account for most non-melanoma deaths. Risk is higher in immunocompromised individuals, organ transplant recipients, and lesions on the ears, lips, or scalp left untreated for years.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Late-Stage & Hidden-Site Delays -->
+                    <div class="col-md-4">
+                        <div class="h-100 p-4 rounded-4 bg-cyan-tint border border-cyan-soft">
+                            <h5 class="fw-bold navy-heading mb-2">
+                                <i class="fa fa-search me-2 brand-cyan"></i>3. Late-Diagnosis & Hidden-Area Cases
+                            </h5>
+                            <p class="text-muted small mb-0">
+                                Fatal outcomes frequently stem from spots in hard-to-see areas—such as the <strong>soles of the feet, under fingernails/toenails (acral melanoma), scalp, or back</strong>—that go unnoticed until an advanced stage. Early-stage detection keeps 5-year survival rates near 99%.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Comparison Table -->
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle small mb-0">
+                        <thead class="bg-cyan-tint">
+                            <tr class="navy-heading">
+                                <th>Skin Cancer Type</th>
+                                <th>Frequency</th>
+                                <th>Spread (Metastasis) Risk</th>
+                                <th>Mortality Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-muted">
+                            <tr>
+                                <td class="fw-semibold navy-heading">Basal Cell Carcinoma (BCC)</td>
+                                <td>Very High (~80% of cases)</td>
+                                <td>Extremely Low</td>
+                                <td>Rarely fatal; mainly causes local skin/tissue damage if untreated</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold navy-heading">Squamous Cell Carcinoma (SCC)</td>
+                                <td>High (~15–20% of cases)</td>
+                                <td>Low to Moderate (if neglected)</td>
+                                <td>Can be fatal if it spreads to lymph nodes or vital organs</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold navy-heading">Melanoma</td>
+                                <td>Lower (~1–2% of cases)</td>
+                                <td>High (if not caught early)</td>
+                                <td>Leading cause of skin cancer deaths due to rapid metastasis</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold navy-heading">Merkel Cell Carcinoma</td>
+                                <td>Rare</td>
+                                <td>High</td>
+                                <td>Aggressive; requires immediate specialist care</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Section 4: Daily Prevention Habits -->
+    <section id="prevention-habits" class="py-4">
+        <div class="container">
+            <div class="text-center mb-4">
+                <span class="badge section-badge rounded-pill px-3 py-1 mb-2">Actionable Protection</span>
+                <h2 class="fw-bold navy-heading mb-2">6 Proven Skin Cancer Prevention Habits</h2>
+                <p class="text-muted mb-0">Consistent daily habits dramatically reduce UV damage and lower your lifetime risk.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Habit 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4 text-center">
+                        <div class="mb-3">
+                            <span class="icon-circle"><i class="fa fa-sun-o"></i></span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Apply Broad-Spectrum SPF 30+</h5>
+                        <p class="text-muted small mb-0">
+                            Wear water-resistant, broad-spectrum sunscreen (UVA & UVB) with SPF 30 or higher every day—even on cloudy days—and reapply every 2 hours outdoors.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Habit 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4 text-center">
+                        <div class="mb-3">
+                            <span class="icon-circle"><i class="fa fa-clock-o"></i></span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Seek Shade During Peak UV Hours</h5>
+                        <p class="text-muted small mb-0">
+                            Limit direct sun exposure between <strong>10:00 AM and 4:00 PM</strong>, when ultraviolet rays are strongest and cause the fastest cellular DNA damage.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Habit 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4 text-center">
+                        <div class="mb-3">
+                            <span class="icon-circle"><i class="fa fa-shield"></i></span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Wear UPF Protective Clothing</h5>
+                        <p class="text-muted small mb-0">
+                            Cover exposed skin with tightly woven long-sleeved shirts, wide-brimmed hats (shading face, ears, and neck), and UV-blocking sunglasses.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Habit 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4 text-center">
+                        <div class="mb-3">
+                            <span class="icon-circle"><i class="fa fa-ban"></i></span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Avoid Tanning Beds & Sunburns</h5>
+                        <p class="text-muted small mb-0">
+                            Indoor tanning devices emit concentrated UV radiation that sharply increases melanoma risk. Even a single blistering sunburn raises lifetime risk.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Habit 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4 text-center">
+                        <div class="mb-3">
+                            <span class="icon-circle"><i class="fa fa-search-plus"></i></span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Perform Monthly Self-Exams</h5>
+                        <p class="text-muted small mb-0">
+                            Check your skin head-to-toe once a month in good lighting using a mirror for your back, scalp, palms, soles, and nails.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Habit 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card insight-card h-100 border border-cyan-soft rounded-4 shadow-sm p-4 text-center">
+                        <div class="mb-3">
+                            <span class="icon-circle"><i class="fa fa-user-md"></i></span>
+                        </div>
+                        <h5 class="fw-bold navy-heading mb-2">Schedule Annual Skin Checkups</h5>
+                        <p class="text-muted small mb-0">
+                            Visit a dermatologist once a year—or sooner if you spot any new, itching, bleeding, or changing mole—for a professional full-body skin exam.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Bottom CTA Banner Linking to Self-Assessment -->
+    <section class="py-5">
+        <div class="container">
+            <div class="bg-cyan-tint border border-cyan-soft rounded-4 p-4 p-md-5 shadow-sm text-center">
+                <h2 class="fw-bold navy-heading mb-2">Ready to Check a Spot on Your Skin?</h2>
+                <p class="text-muted mx-auto mb-4" style="max-width: 640px;">
+                    Put these insights into practice with our 2-minute guided ABCDE self-assessment and generate a printable summary for your dermatologist.
+                </p>
+                <a href="sign-in_form.html" class="btn btn-derma px-4 py-2 rounded-3 fs-6">
+                    Start Self-Assessment <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <div class="col-md-5">
+                    <a href="index.html#home" class="text-decoration-none d-inline-flex align-items-center mb-2">
+                        <i class="fa fa-user-md me-2 brand-cyan" style="font-size: 28px;"></i>
+                        <span class="fs-4 fw-bold brand-cyan">Derma Scan</span>
+                    </a>
+                    <p class="text-secondary small mb-0">
+                        Empowering individuals with skin cancer awareness, ABCDE early detection guidance, and proactive self-assessment resources.
+                    </p>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="fw-bold text-uppercase mb-3 brand-cyan">Quick Links</h6>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><a href="index.html#home" class="footer-link text-secondary text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="index.html#about-section" class="footer-link text-secondary text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="insights.html" class="footer-link text-secondary text-decoration-none">Skin Insights</a></li>
+                        <li class="mb-2"><a href="assessment.html" class="footer-link text-secondary text-decoration-none">Self-Assessment</a></li>
+                        <li><a href="index.html#contactUsForm" class="footer-link text-secondary text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h6 class="fw-bold text-uppercase mb-3 brand-cyan">Contact</h6>
+                    <ul class="list-unstyled text-secondary small mb-3">
+                        <li class="mb-2"><i class="fa fa-map-marker me-2 brand-cyan"></i>123 Health Avenue, Medical District</li>
+                        <li class="mb-2"><i class="fa fa-envelope me-2 brand-cyan"></i>support@dermascan.org</li>
+                        <li><i class="fa fa-phone me-2 brand-cyan"></i>+92 (300) 123-4567</li>
+                    </ul>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="footer-link text-secondary" aria-label="Facebook"><i class="fa fa-facebook fs-5"></i></a>
+                        <a href="#" class="footer-link text-secondary" aria-label="Twitter"><i class="fa fa-twitter fs-5"></i></a>
+                        <a href="#" class="footer-link text-secondary" aria-label="Instagram"><i class="fa fa-instagram fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-3 text-center text-secondary small">
+                <p class="mb-1">
+                    <strong>Medical Disclaimer:</strong> Derma Scan provides educational self-assessment tools and awareness resources only and does not replace professional medical advice or diagnosis. Consult a qualified dermatologist for any skin concerns.
+                </p>
+                <p class="mb-0">© 2026 Derma Scan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>
