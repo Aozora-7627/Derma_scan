@@ -15,6 +15,10 @@
          <!-- bootsrap -->
          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
 
+         <!-- Bootstrap JS Bundle (required for hamburger menu toggle) -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    
+
         <style>
             .nav-logo a {
                 text-decoration: none;
@@ -400,7 +404,7 @@
                 </div>
             </div>
         </section>
-    </body>
+    
     <!-- Footer -->
     <footer class="bg-dark text-light pt-5 pb-3 mt-5">
         <div class="container">
@@ -453,4 +457,15 @@
             </div>
         </div>
     </footer>
+
+    <script>
+            document.querySelectorAll('#dermaNavbar .nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    const collapseEl = document.getElementById('dermaNavbar');
+                    const instance = bootstrap.Collapse.getInstance(collapseEl);
+                    if (instance) instance.hide();
+                });
+            });
+     </script>
+ </body>       
 </html>
