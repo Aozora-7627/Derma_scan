@@ -32,14 +32,46 @@
             .text-center a{
                 text-decoration: none;
             }
+            .nav-logo a {
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-logo i {
+            color: #48c5f0;
+        }
+        .text-deepink {
+            color: #48c5f0;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .navbar .nav-link {
+            color: #1e293b;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: #48c5f0 !important;
+        }
         </style>
     </head>
     <body>
+        <div class="navbar navbar-expand-lg bg-white border-bottom sticky-top px-3 px-md-4 py-2 ">
+            <div class="container">
+                <div class="nav-logo">
+                    <a href="index.html#home">
+                        <i class="fa fa-user-md" style="font-size: 36px;"></i>
+                        <span class="font-heading text-2xl font-bold text-deepink">Derma Scan</span>
+                    </a>
+                </div>  
+            </div>
+        </div>
         <section id="contactUsForm" class="contact form py-4">
             <div class="container">
                 <div class="text-center mb-4">
-                    <a href="index.html">
-                    <h2 class="fw-bold text-dark">Contact Us</h2></a>
+                    <h2 class="fw-bold text-dark">Contact Us</h2>
                     <p class="text-muted">Have Qs, reach out to us</p>
                 </div>
 
