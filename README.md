@@ -1,6 +1,7 @@
 # Derma Scan — Skin Cancer Awareness & Self-Assessment Platform
 
 Derma Scan is a responsive, cloud-backed web application designed to promote skin cancer awareness, educate users on the **ABCDE** melanoma warning signs, and provide a structured self-assessment tool with persistent personal health tracking.
+link[ https://derma-scan12.netlify.app ]
 
 > **Medical Disclaimer:** Derma Scan provides educational resources and self-assessment logging only. It is **not** a medical diagnostic tool and does not replace professional evaluation by a qualified dermatologist or healthcare provider.
 ![alt DermaScan website](Overview.png)
